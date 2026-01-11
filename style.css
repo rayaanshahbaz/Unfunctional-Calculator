@@ -1,0 +1,75 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    background-color: #484848;
+    font-family: Arial;
+}
+
+.title {
+    color: #ccc;
+}
+
+.calculator {
+    width: 300px;
+    background: #222;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.display {
+    width: 94%;
+    height: 60px;
+    margin-bottom: 25px;
+    text-align: left;
+    margin-left: auto;
+    font-size: 24px;
+    padding: 10px;
+    border: none;
+    border-radius: 2px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 55px;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    /* iPhone round buttons */
+    cursor: pointer;
+}
+
+
+.number {
+    background-color: #333;
+    color: white;
+}
+
+.top {
+    background-color: #a5a5a5;
+    color: black;
+}
+
+.operator {
+    background-color: #ff9f0a;
+    color: white;
+}
+
+.equal {
+    background-color: #ff9f0a;
+    color: white;
+}
+
+.zero {
+    grid-column: span 1;
+}
+
+button:hover {
+    opacity: 0.8;
+}
